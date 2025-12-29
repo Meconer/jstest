@@ -16,4 +16,6 @@ export function check_jump() {
     return true;
   }
   return false;
-}
+};
+
+export const random_float = Math.random
